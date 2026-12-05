@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use UrbanNav, please cite the paper below."
+title: "UrbanNav: An Open-Sourced Multisensory Dataset for Benchmarking Positioning Algorithms Designed for Urban Areas"
+type: dataset
+license: MIT
+repository-code: "https://github.com/IPNL-POLYU/UrbanNavDataset"
+url: "https://ipnl.io/en/resources/urbannav-dataset/"
+keywords:
+  - positioning
+  - localization
+  - GNSS
+  - urban canyons
+  - LiDAR
+  - benchmark dataset
+authors:
+  - family-names: Hsu
+    given-names: Li-Ta
+  - family-names: Huang
+    given-names: Feng
+  - family-names: Ng
+    given-names: Hoi-Fung
+  - family-names: Zhang
+    given-names: Guohao
+  - family-names: Zhong
+    given-names: Yihan
+  - family-names: Bai
+    given-names: Xiwei
+  - family-names: Wen
+    given-names: Weisong
+preferred-citation:
+  type: article
+  title: "Hong Kong UrbanNav: An Open-Source Multisensory Dataset for Benchmarking Urban Navigation Algorithms"
+  journal: "NAVIGATION: Journal of the Institute of Navigation"
+  volume: 70
+  issue: 4
+  year: 2023
+  doi: "10.33012/navi.602"
+  authors:
+    - family-names: Hsu
+      given-names: Li-Ta
+    - family-names: Huang
+      given-names: Feng
+    - family-names: Ng
+      given-names: Hoi-Fung
+    - family-names: Zhang
+      given-names: Guohao
+    - family-names: Zhong
+      given-names: Yihan
+    - family-names: Bai
+      given-names: Xiwei
+    - family-names: Wen
+      given-names: Weisong
